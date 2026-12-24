@@ -1,0 +1,13 @@
+{
+  "id": "carat",
+  "name": "Carat",
+  "description": "A dark macro cover, an asymmetric showcase that gives one piece the space of four, and a deep oxblood story band.",
+  "best_for": "Jewellery, watches and accessories",
+  "backend": "commerce",
+  "es": {
+    "name": "Carat",
+    "description": "Una portada oscura de primer plano, una vitrina asimétrica que le da a una pieza el espacio de cuatro y una franja de historia en vino profundo.",
+    "best_for": "Joyería, relojes y accesorios"
+  },
+  "hero_compact": false
+}
